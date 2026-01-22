@@ -1,0 +1,39 @@
+header{
+background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-yOS-joAl6yKdIxzBm1AWwZV-aJWygIaOHw&s");
+  color: white;
+}
+body {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-yOS-joAl6yKdIxzBm1AWwZV-aJWygIaOHw&s");
+  background-size: cover;
+background-repeat: no-repeat;
+
+}
+head{
+   background-image: url("https://i.pinimg.com/736x/ef/e9/2f/efe92f3d1b4975b89bfc0838b931f419.jpg");
+}
+
+.card {
+  margin-top: 40px;
+}
+
+p {
+  font-size: 18px;
+}
+
+.main-header {
+  color: white;
+  text-align: center;
+  font-size: 3rem;               
+  font-weight: bold;
+  padding: 30px 0;               
+  margin-bottom: 20px;
+}
+
+.card-formulario {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3dk0UJFpZAuIK3saIVDahZbvjj74ngEoZow&s');
+  background-size: cover;
+  background-position: center;
+  color: white; 
+  border-radius: 20px;
+}
+
